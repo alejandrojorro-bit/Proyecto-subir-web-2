@@ -1,131 +1,141 @@
-/* Estilos generales */
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madrid en imágenes y vídeos</title>
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-body {
-    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    background-color: #f8f9fa;
-    color: #212529;
-    line-height: 1.6;
-}
+    <!-- CABECERA / INTRODUCCIÓN -->
+    <header class="site-header">
+        <h1>Descubre Madrid</h1>
+        <p>Un recorrido visual por los rincones más emblemáticos y la esencia de la capital.</p>
+    </header>
 
-/* Encabezados de sección */
-.galeria, .videos {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 4rem 1.5rem;
-}
+    <!-- CUERPO PRINCIPAL -->
+    <main>
 
-.titulo-seccion {
-    text-align: center;
-    margin-bottom: 3rem;
-}
+        <!-- GALERÍA DE FOTOGRAFÍAS -->
+        <section class="galeria" id="galeria">
+            <div class="titulo-seccion">
+                <p>POSTALES DE LA CAPITAL</p>
+                <h2>Madrid en imágenes</h2>
+                <span>Seis rincones que te enamorarán</span>
+            </div>
 
-.titulo-seccion p {
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 2px;
-    color: #d90429; /* Rojo inspirado en Madrid */
-    text-transform: uppercase;
-    margin-bottom: 0.5rem;
-}
+            <div class="galeria-grid">
+                <div class="foto">
+                    <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=1000"
+                         alt="Panorámica de Madrid" loading="lazy">
+                    <div class="foto-texto">
+                        <h3>El corazón de Madrid</h3>
+                        <p>Una ciudad llena de vida</p>
+                    </div>
+                </div>
 
-.titulo-seccion h2 {
-    font-size: 2.2rem;
-    margin-bottom: 0.5rem;
-}
+                <div class="foto">
+                    <img src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?w=1000"
+                         alt="Calles de Madrid" loading="lazy">
+                    <div class="foto-texto">
+                        <h3>Calles con encanto</h3>
+                        <p>Historia en cada rincón</p>
+                    </div>
+                </div>
 
-.titulo-seccion span {
-    color: #6c757d;
-    font-size: 1.05rem;
-}
+                <div class="foto">
+                    <img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=1000"
+                         alt="Arquitectura urbana" loading="lazy">
+                    <div class="foto-texto">
+                        <h3>Arquitectura</h3>
+                        <p>La belleza de la ciudad</p>
+                    </div>
+                </div>
 
-/* --- GALERÍA DE FOTOGRAFÍAS --- */
-.galeria-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 1.5rem;
-}
+                <div class="foto">
+                    <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=1000"
+                         alt="Ambiente de ciudad" loading="lazy">
+                    <div class="foto-texto">
+                        <h3>Vida madrileña</h3>
+                        <p>Ambiente a todas horas</p>
+                    </div>
+                </div>
 
-.foto {
-    position: relative;
-    border-radius: 12px;
-    overflow: hidden;
-    height: 280px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-}
+                <div class="foto">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1000"
+                         alt="Eventos y espectáculos" loading="lazy">
+                    <div class="foto-texto">
+                        <h3>Ocio y espectáculos</h3>
+                        <p>Siempre hay algo que hacer</p>
+                    </div>
+                </div>
 
-.foto img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.4s ease;
-}
+                <div class="foto">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000"
+                         alt="Restaurante y gastronomía" loading="lazy">
+                    <div class="foto-texto">
+                        <h3>Gastronomía</h3>
+                        <p>Sabores para recordar</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-.foto:hover img {
-    transform: scale(1.08);
-}
+        <!-- SECCIÓN DE VÍDEOS -->
+        <section class="videos" id="videos">
+            <div class="titulo-seccion">
+                <p>DESCUBRE MADRID EN MOVIMIENTO</p>
+                <h2>Madrid a través de vídeos</h2>
+                <span>¡Dale al play y déjate sorprender!</span>
+            </div>
 
-.foto-texto {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent 60%);
-    color: #ffffff;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: 1.5rem;
-}
+            <div class="videos-grid">
+                <article class="video-card">
+                    <div class="video">
+                        <iframe
+                            src="https://www.youtube.com/embed/y59BY52m0BQ"
+                            title="Vídeo promocional de Madrid"
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>Madrid, una ciudad para vivir</h3>
+                        <p>
+                            Descubre sus monumentos, sus calles,
+                            su gastronomía y su ambiente.
+                        </p>
+                    </div>
+                </article>
 
-.foto-texto h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.25rem;
-}
+                <article class="video-card">
+                    <div class="video">
+                        <iframe
+                            src="https://www.youtube.com/embed/bvkJqTDzcCk"
+                            title="Madrid es chulo, vídeo turístico"
+                            allowfullscreen
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>La magia de Madrid</h3>
+                        <p>
+                            Conoce la cultura, las experiencias
+                            y el estilo de vida de la capital.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-.foto-texto p {
-    font-size: 0.9rem;
-    color: #e9ecef;
-}
+    </main>
 
-/* --- SECCIÓN DE VÍDEOS --- */
-.videos-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 2rem;
-}
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <p>&copy; 2026 - Madrid en imágenes y vídeos. Todos los derechos reservados.</p>
+    </footer>
 
-.video-card {
-    background: #ffffff;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-}
-
-.video {
-    position: relative;
-    aspect-ratio: 16 / 9; /* Mantiene proporción panorámica */
-    width: 100%;
-}
-
-.video iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-}
-
-.video-info {
-    padding: 1.5rem;
-}
-
-.video-info h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.5rem;
-}
-
-.video-info p {
-    color: #495057;
-    font-size: 0.95rem;
-}
+</body>
+</html>
